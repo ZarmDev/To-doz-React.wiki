@@ -50,5 +50,6 @@ Settings
 
 Dashboard
 
-Fix bug where using | or · breaks the pane because of these lines of code:
-```var tempItems = this.state.items.split('·')``` and ```tempItems[value] = `${title.innerText}|${description.innerText}|${className}`;```
+Add some buttons when editing to help format
+
+Add some features in Google Docs (word count, format, maybe all of the insert stuff)
